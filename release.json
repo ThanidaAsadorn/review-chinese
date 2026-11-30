@@ -1,8 +1,17 @@
 {
-  "version": "2.1",
-  "revision": 1,
-  "date": "2026-11-26",
+  "version": "2.2",
+  "revision": 2,
+  "date": "2026-11-30",
   "history": [
+    {
+      "version": "2.2",
+      "date": "2026-11-30",
+      "changes": [
+        "Restored textbook exercise prompts and reference answers for 阅读 lessons 1–7.",
+        "Added 成语与熟语 reference lists with pinyin, meanings, Mandarin audio and examples.",
+        "Textbook answer drafts and self-check progress are saved locally and included in backups. Original lessons and generated practice remain unchanged."
+      ]
+    },
     {
       "version": "2.1",
       "date": "2026-11-26",
