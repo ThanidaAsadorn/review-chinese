@@ -1,8 +1,15 @@
 {
-  "version": "2.2",
-  "revision": 2,
+  "version": "2.2.1",
+  "revision": 3,
   "date": "2026-11-30",
   "history": [
+    {
+      "version": "2.2.1",
+      "date": "2026-11-30",
+      "changes": [
+        "Removed the 课本练习 tab from reading lesson navigation. Existing exercise data and saved answers are retained; 成语与熟语 and all other features remain available."
+      ]
+    },
     {
       "version": "2.2",
       "date": "2026-11-30",
