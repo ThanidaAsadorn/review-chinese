@@ -1,8 +1,17 @@
 {
-  "version": "2.2.1",
-  "revision": 3,
-  "date": "2026-11-30",
+  "version": "2.3",
+  "revision": 4,
+  "date": "2026-12-01",
   "history": [
+    {
+      "version": "2.3",
+      "date": "2026-12-01",
+      "changes": [
+        "Restored nine main textbook dialogues across 商务 lessons 1–5 in the Read tab, with original speakers and page references.",
+        "Kept non-dialogue readings, all vocabulary and grammar, existing lesson IDs and reading passage positions unchanged.",
+        "Preserved saved vocabulary details and all existing study records during this dialogue-only update."
+      ]
+    },
     {
       "version": "2.2.1",
       "date": "2026-11-30",
@@ -34,5 +43,6 @@
         "21 lessons in 阅读、综合、口语、商务; six practice modes and personal review tools."
       ]
     }
-  ]
+  ],
+  "dialogueOnly": true
 }
