@@ -1,8 +1,17 @@
 {
-  "version": "2.3",
-  "revision": 4,
-  "date": "2026-12-01",
+  "version": "2.4",
+  "revision": 5,
+  "date": "2026-12-13",
   "history": [
+    {
+      "version": "2.4",
+      "date": "2026-12-13",
+      "changes": [
+        "Added 综合 Lesson 13 爱也手机 愁也手机 and 商务 Lesson 6 企业文化.",
+        "Full main readings, vocabulary with pinyin and English meanings, grammar with examples, and available source exercises in Read; existing practice modes enabled.",
+        "23 lessons total. No existing lessons or personal study records removed. Original listening recording for 商务 6 is not included."
+      ]
+    },
     {
       "version": "2.3",
       "date": "2026-12-01",
@@ -43,6 +52,5 @@
         "21 lessons in 阅读、综合、口语、商务; six practice modes and personal review tools."
       ]
     }
-  ],
-  "dialogueOnly": true
+  ]
 }
